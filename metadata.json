@@ -1,0 +1,6 @@
+{
+  "name": "PERCEVA",
+  "description": "AI-powered accessibility and assistive intelligence platform helping blind and visually impaired users understand surroundings, read printed text, identify objects and currency, and interact naturally by voice.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
